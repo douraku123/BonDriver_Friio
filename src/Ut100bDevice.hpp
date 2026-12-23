@@ -15,7 +15,7 @@
 namespace friio {
 
 constexpr uint16_t kUt100bVid = 0x3275;
-constexpr uint16_t kUt100bPid = 0x7020;
+constexpr uint16_t kUt100bPid = 0x6051;
 constexpr uint16_t kUt100bColdVid = 0x1738;
 constexpr uint16_t kUt100bColdPid = 0x5211;
 
