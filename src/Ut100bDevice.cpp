@@ -259,7 +259,7 @@ bool Ut100bDevice::Init() {
     for (uint8_t reg = 0x10; reg < 0x20; ++reg) {
         if (!RegWrite(card_addr_, reg, 0x00, ok)) return false;
     }
-    if (ts_mode != 0x80) return false;
+1. // if (ts_mode != 0x80) return false;
     open_ = true;
     return true;
 }
