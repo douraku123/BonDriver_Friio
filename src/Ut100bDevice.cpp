@@ -254,7 +254,8 @@ bool Ut100bDevice::Init() {
 
     if (!Send(0x0a, 0, 0, d, 1)) return false;
     SleepMs(30);
-
+    
+    ts_mode = 0x80;
     if (!RegWrite(card_addr_, 0x05, ts_mode, ok)) return false;
     for (uint8_t reg = 0x10; reg < 0x20; ++reg) {
         if (!RegWrite(card_addr_, reg, 0x00, ok)) return false;
